@@ -9,8 +9,8 @@ This project automates the setup of a Minecraft server on AWS EC2. Terraform pro
 - Terraform
 - Ansible
 - AWS CLI
-- An AWS key pair `.pem` file placed at `~/.ssh/myKeyPair.pem`
-- AWS credentials in `~/.aws/credentials` (get these from the AWS Academy Learner Lab)
+- An AWS key pair `.pem`
+- AWS credentials in `~/.aws/credentials`
 - Your key pair name set in `terraform.tfvars`:
 
 ```hcl
